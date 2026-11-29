@@ -7,8 +7,8 @@ module UC_tb;
     wire [8:0] controles;
 
     UC dut (
-        .Opcode(Opcode), .RegDst(RegDst), .Branch(Branch), .MemRead(MemRead),
-        .MemtoReg(MemtoReg), .AluOP(AluOP), .MemWrite(MemWrite), .AluSrc(AluSrc),
+        .Opcode(Opcode), .RegDst(RegDst), .Branch(Branch), .txtRead(MemRead),
+        .txttoReg(MemtoReg), .AluOP(AluOP), .txtWrite(MemWrite), .AluSrc(AluSrc),
         .RegWrite(RegWrite), .Jump(Jump), .ExtZero(ExtZero)
     );
     assign controles = {RegDst, AluSrc, RegWrite, MemRead, MemWrite,

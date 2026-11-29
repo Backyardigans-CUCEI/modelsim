@@ -8,7 +8,7 @@ module MemoriaDatos_tb;
     wire direccion_valida;
 
     MemoriaDatos dut (
-        .clk(clk), .reset(reset), .MemRead(MemRead), .MemWrite(MemWrite),
+        .clk(clk), .reset(reset), .txtRead(MemRead), .txtWrite(MemWrite),
         .direccion(direccion), .dato_escritura(dato_escritura),
         .dato_lectura(dato_lectura), .direccion_valida(direccion_valida)
     );

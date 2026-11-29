@@ -1,7 +1,7 @@
 `timescale 1ns/1ps
 
 module MemoriaInstrucciones #(
-    parameter ARCHIVO = "mem/programa.mem"
+    parameter ARCHIVO = "mem/programa.txt"
 ) (
     input wire [31:0] direccion,
     output wire [31:0] instruccion
