@@ -10,7 +10,7 @@
 - Unidad de control principal
 - Control de ALU
 - Memoria de datos
-- Multiplexores
+- Multiplexor
 - Extensores de inmedianto
 - Logica de seleccion del siguiente PC
 
