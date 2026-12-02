@@ -1,6 +1,7 @@
-/sim/work/
-/modelsim.ini
-/transcript
+*.cr.mti
+*.mpf
+work/
+transcript
 *.wlf
 *.vcd
 *.vvp
