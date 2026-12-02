@@ -1,17 +1,21 @@
 quit -sim
-vdel -all -lib work
+#para que borre lo que tenia work de otras compilaciones antes
+if {[file exists work]} {
+    vdel -all -lib work
+}
 vlib work
 
-# 1. Módulos comunes y etapas del pipeline
-vlog rtl/01_fetch/*.v
-vlog rtl/02_decode/*.v
-vlog rtl/03_execute/*.v
-vlog rtl/04_memory/*.v
-vlog rtl/05_writeback/*.v
-vlog rtl/comun/*v
+# 1. Modulo base y las 5 etapas
+vlog rtl/mux2.v
+vlog rtl/fetch/*.v
+vlog rtl/decode/*.v
+vlog rtl/execute/*.v
+vlog rtl/memory/*.v
+vlog rtl/writeback/*.v
 
-vlog rtl/MIPS_Monociclo.v
+# 2. Modulo principal (Top-Level)
+vlog rtl/mips_monociclo.v
 
-# 3. Testbenches de módulos y testbench principal
+# 3. Testbenches unitarios y testbench completo
 vlog tb/modulos/*.v
-vlog tb/MIPS_Monociclo_tb.v
+vlog tb/tb_mips_monociclo.v
