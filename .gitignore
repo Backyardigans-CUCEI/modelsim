@@ -1,0 +1,7 @@
+*.cr.mti
+*.mpf
+work/
+transcript
+*.wlf
+*.vcd
+*.vvp

@@ -14,8 +14,6 @@
 - Extensores de inmedianto
 - Logica de seleccion del siguiente PC
 
-## Instalación
-
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/Backyardigans-CUCEI/modelsim/edit/main/README.md
+## Instalación y replicación 
+Guía de instalación y replicación en modelsim:
+   Consulta la guía visual paso a paso en [Google Docs](https://docs.google.com/document/d/1boRraAbJT74o1fMUIIbqoPk1gDaOBWPyUUMmmF6FtdM/edit?usp=sharing)
